@@ -1,1 +1,15 @@
 /* Add CSS Styling */
+.black-back {
+    background-color: #000000;
+    color: white; 
+}
+
+.yellow-back {
+    background-color:hsl(56, 100%, 50%);
+}
+
+.black-back,
+.yellow-back {
+   font-size: 28px;
+   font-family: helvetica, "Times New Roman", sans-serif; 
+}
